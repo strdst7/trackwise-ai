@@ -1,3 +1,4 @@
+<div align="center">
 
 # 🚑 TrackWise AI
 
@@ -6,18 +7,35 @@
 AI-powered shortage prevention using Ultra5G-connected real-time asset tracking, risk forecasting and workforce coordination.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AINXT-2026-blue" />
-  <img src="https://img.shields.io/badge/Challenge-Goods%20%26%20Inventory%20Tracking-success" />
-  <img src="https://img.shields.io/badge/AI-Meaningful%20AI-orange" />
-  <img src="https://img.shields.io/badge/U%20Mobile-Ultra5G-red" />
-  <img src="https://img.shields.io/badge/Tencent-Cloud-00A4FF" />
+  <img src="https://img.shields.io/badge/AINXT-2026-blue" alt="AINXT 2026" />
+  <img src="https://img.shields.io/badge/Challenge-Goods%20%26%20Inventory%20Tracking-success" alt="Challenge" />
+  <img src="https://img.shields.io/badge/AI-Meaningful%20AI-orange" alt="Meaningful AI" />
+  <img src="https://img.shields.io/badge/U%20Mobile-Ultra5G-red" alt="Ultra5G" />
+  <img src="https://img.shields.io/badge/Tencent-Cloud-00A4FF" alt="Tencent Cloud" />
 </p>
 
 ### Track → Predict → Recommend → Act
 
-# Problem
+</div>
 
-Imagine it's 2:17 AM in a hospital emergency department.
+---
+
+<p align="center">
+  <img src="./assets/screenshots/dashboard-hero.png" width="100%" alt="TrackWise AI Dashboard" />
+</p>
+
+<p align="center">
+  <em>
+  Live Digital Twin visualising ward status, wheelchair availability,
+  AI risk scores, recommendations and workforce actions.
+  </em>
+</p>
+
+---
+
+# Overview
+
+Imagine it's **2:17 AM** in a hospital emergency department.
 
 A patient urgently needs a wheelchair.
 
@@ -27,18 +45,50 @@ The problem isn't a lack of wheelchairs.
 
 The problem is discovering shortages and resource imbalances too late.
 
-Current systems show what is available now.
+TrackWise AI helps hospitals predict shortages before they happen and coordinate immediate intervention using AI and Ultra5G-enabled real-time visibility.
 
-They do not answer:
+---
 
-- Which ward is about to run out?
-- How serious is the risk?
-- What action should be taken?
-- Who should perform it?
+# Challenge
 
-TrackWise focuses on one specific challenge:
+## AI NXT 2026
+### Challenge 03 — Real-Time Goods & Inventory Tracking
 
-### Preventing wheelchair shortages before they affect hospital operations.
+> How might we use AI and 5G to track goods or shared assets in real time, using movement and usage patterns to anticipate shortages and guide replenishment, allocation or redistribution?
+
+---
+
+# Our Focus
+
+Rather than solving inventory tracking in general, TrackWise focuses on one specific problem:
+
+## Preventing hospital wheelchair shortages before they affect operations.
+
+Future versions can support:
+
+- Emergency carts
+- PPE
+- Portable medical equipment
+
+However, this prototype focuses exclusively on wheelchairs to create a focused, believable solution.
+
+---
+
+# Why This Matters
+
+Hospitals don't usually suffer from a lack of equipment.
+
+They suffer from:
+
+- Poor visibility
+- Resource imbalance
+- Delayed response
+
+A wheelchair sitting unused in one ward is effectively unavailable to another ward that urgently needs it.
+
+TrackWise helps hospitals identify these imbalances early and act before patient care is affected.
+
+---
 
 # Solution
 
@@ -56,13 +106,47 @@ The platform:
 
 ✅ Visualises operational risk through a Digital Twin
 
-Future versions can support:
+---
 
-- Emergency carts
-- PPE
-- Portable medical equipment
+# Demo Scenario
 
-However, this prototype focuses on wheelchairs to validate the approach.
+```text
+Patient Surge
+
+↓
+
+Demand Spike
+
+↓
+
+Live Availability Updates
+
+↓
+
+AI Risk Analysis
+
+↓
+
+Risk Score: 91%
+
+↓
+
+Recommendation Generated
+
+↓
+
+Task Assigned
+
+↓
+
+Staff Executes
+
+↓
+
+Shortage Prevented
+```
+
+---
 
 # Meaningful AI
 
@@ -75,8 +159,9 @@ TrackWise uses AI to perform real operational work.
 - Simulated patient demand
 - Inter-ward movement activity
 
-## AI Processing
+## Processing
 
+```text
 Demand Forecasting
 
 ↓
@@ -86,11 +171,11 @@ Risk Scoring
 ↓
 
 Recommendation Generation
+```
 
-## Outputs
+## Example Output
 
-Example:
-
+```text
 Ward B
 
 Risk Score: 91%
@@ -100,12 +185,15 @@ Predicted Shortage:
 
 Recommendation:
 Transfer 4 Wheelchairs From Ward C
+```
 
-## Prototype Note
+### Prototype Note
 
-The current prototype uses simulated operational data to demonstrate forecasting, risk scoring and recommendation generation.
+This prototype uses simulated operational data to demonstrate forecasting, risk scoring and recommendation generation.
 
-The purpose is to validate the decision-making workflow rather than claim production accuracy.
+The purpose is to validate decision-making workflows, not claim production-grade accuracy.
+
+---
 
 # Purposeful Ultra5G
 
@@ -113,124 +201,92 @@ TrackWise does not use Ultra5G simply for notifications or dashboards.
 
 Ultra5G specifically enables:
 
-## Mobile Asset Visibility
+### Mobile Asset Visibility
 
 Wheelchairs continuously move between wards, corridors, lifts and storage locations.
 
-Ultra5G enables location updates while assets and staff remain mobile throughout the hospital.
+Ultra5G allows location updates while assets and staff remain mobile throughout the hospital.
 
----
+### High Device Density
 
-## High Device Density
-
-TrackWise can ingest updates from:
+TrackWise can ingest updates simultaneously from:
 
 - RFID Readers
 - QR Scanners
 - Staff Devices
 - IoT Gateways
 
-simultaneously across the hospital.
+across large facilities.
 
----
+### Low-Latency Decision Making
 
-## Low-Latency Decision Making
-
-Wheelchair movement
-
-↓
-
-Live availability update
+```text
+Wheelchair Moves
 
 ↓
 
-AI recalculates risk
+Location Updates
 
 ↓
 
-Recommendation generated
+AI Recalculates Risk
 
 ↓
 
-Task delivered to porter
+Recommendation Generated
 
 ↓
 
-Action taken
+Task Sent To Porter
 
----
+↓
 
-## Workforce Mobility
+Action Taken
+```
 
-Porters and operational staff receive assignments while actively moving throughout the facility, not while sitting at fixed workstations.
+### Workforce Mobility
+
+Porters receive assignments while actively moving around the hospital, not while sitting at fixed workstations.
 
 This is where Ultra5G creates operational value beyond traditional connectivity.
 
-# Working Demo
-
-## Initial State
-
-Ward B
-
-Wheelchairs Available: 8
-
-Risk Score: 12%
-
 ---
 
-## Event
+# Architecture
 
-Simulated patient surge in Ward B.
+```mermaid
+flowchart LR
 
-Expected demand increases.
+A[Wheelchairs]
 
----
+A --> B[RFID / QR Tracking]
 
-## AI Response
+B --> C[Ultra5G Network]
 
-Expected Demand: 15
+C --> D[TrackWise Platform]
 
-Available Wheelchairs: 8
+D --> E[Inventory Engine]
+D --> F[Asset Engine]
 
-Risk Score: 91%
+E --> G[AI Forecast Engine]
+F --> G
 
-Predicted Shortage: 42 Minutes
+G --> H[Risk Scoring]
 
----
+H --> I[Recommendation Engine]
 
-## Recommendation
+I --> J[Task Service]
 
-Transfer 4 Wheelchairs
+J --> K[Porter Mobile App]
 
-Ward C → Ward B
+G --> L[Digital Twin Dashboard]
 
-Estimated Impact:
+K --> M[Transfer Completed]
 
-Risk Reduced From 91% → 11%
-
----
-
-## Workforce Action
-
-Task Generated
-
-↓
-
-Task Accepted
-
-↓
-
-Transfer Completed
+M --> N[Shortage Prevented]
+```
 
 ---
-
-## Outcome
-
-Wheelchairs Available: 12
-
-Risk Score: 11%
-
-Shortage Prevented
 
 # Practical Benefit & Sustainability
 
@@ -242,45 +298,21 @@ Instead of buying more wheelchairs, hospitals can make better use of wheelchairs
 
 ### Staff Search Time
 
-Before
+| Metric | Before | After |
+|----------|----------|----------|
+| Search Time | 15 min | 5 min |
 
-15 minutes per shift searching for wheelchairs
-
-After
-
-5 minutes per shift
-
-Improvement
-
-67% reduction
+**67% reduction**
 
 ---
 
 ### Wheelchair Utilisation
 
-Before
+| Metric | Before | After |
+|----------|----------|----------|
+| Utilisation | 60% | 80% |
 
-60%
-
-After
-
-80%
-
-Improvement
-
-33% increase
-
----
-
-### Resource Allocation
-
-Before
-
-Reactive transfers after shortages occur
-
-After
-
-Predictive redistribution before shortages occur
+**33% improvement**
 
 ---
 
@@ -289,26 +321,89 @@ Predictive redistribution before shortages occur
 - Better use of existing equipment
 - Reduced idle assets
 - Reduced unnecessary purchases
-- Reduced staff time spent searching
+- Reduced staff search effort
 - Improved operational efficiency
 
+---
 
-# Why This Matters
+# AI NXT Alignment
 
-Most hospitals already own the resources they need.
+✅ Problem-Solution Fit
 
-The challenge is ensuring those resources are in the right place at the right time.
+Preventing wheelchair shortages in emergency wards.
 
-TrackWise AI helps hospitals move from:
+✅ Meaningful AI
 
-Reactive Operations
+Forecasting, risk scoring and redistribution recommendations.
 
-↓
+✅ Purposeful Ultra5G
 
-Predictive Operations
+Real-time asset telemetry, live risk updates and workforce coordination.
 
-↓
+✅ Working Prototype
 
-Preventative Operations
+Interactive dashboard, Digital Twin, recommendation flow and task lifecycle.
 
-using AI-powered forecasting and Ultra5G-connected real-time resource visibility.
+✅ Practical Benefit
+
+Better use of existing resources instead of buying more equipment.
+
+---
+
+# Technology Stack
+
+### Frontend
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+
+### Backend
+
+- FastAPI
+- Python
+
+### Database
+
+- PostgreSQL
+- Redis
+
+### AI
+
+- XGBoost
+- Forecast Engine
+- Risk Scoring Engine
+- Recommendation Engine
+
+### Infrastructure
+
+- Docker
+- Tencent Cloud
+
+### Connectivity
+
+- U Mobile Ultra5G
+
+---
+
+# Team
+
+| Member | Role |
+|----------|----------|
+| Nur Amirah Mohd Kamil | Product Lead • Solution Architect • AI Lead |
+| Nik Harith Sharifuddin | Engineering Lead |
+| Chia Wen-Howe | Design Lead |
+| Oscar Kong Jian Fung | QA & Business Validation |
+
+---
+
+<div align="center">
+
+# One Less Search.
+# One Less Shortage.
+# One Better Outcome.
+
+TrackWise AI helps hospitals make better use of the resources they already have.
+
+</div>
