@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --tw-healthy: #22C55E;
+  --tw-at-risk: #F59E0B;
+  --tw-critical: #DC2626;
+  --tw-blue: #2563EB;
+  --tw-black: #111111;
+  --tw-white: #FFFFFF;
+}
+
+body {
+  background-color: #F8FAFC;
+  color: #111111;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
