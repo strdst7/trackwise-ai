@@ -21,7 +21,8 @@ AI-powered shortage prevention using Ultra5G-connected real-time asset tracking,
 ---
 
 <p align="center">
-  <img src="./assets/screenshots/dashboard-hero.png" width="100%" alt="TrackWise AI Dashboard" />
+  <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/b77ee3bd-ae55-41fb-a3c6-b1b19e6fb2e3" />
+
 </p>
 
 <p align="center">
